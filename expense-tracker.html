@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expense Tracker · Alson Entuna</title>
+  <meta name="description" content="Expense Tracker — a WPF/.NET app with multi-currency conversion and a piggy bank feature, built by Alson Entuna.">
+  <link rel="canonical" href="https://alsonentuna.github.io/expense-tracker.html">
+  <meta name="theme-color" content="#0b1311">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Alson Entuna">
+  <meta property="og:title" content="Expense Tracker · Alson Entuna">
+  <meta property="og:description" content="Expense Tracker — a WPF/.NET app with multi-currency conversion and a piggy bank feature, built by Alson Entuna.">
+  <meta property="og:url" content="https://alsonentuna.github.io/expense-tracker.html">
+  <meta property="og:image" content="https://alsonentuna.github.io/assets/img/expensetracker-header.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/alson-logo-grn.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="index.html"><img src="assets/img/alson-logo-grn.webp" width="32" height="32" alt="">Alson Entuna</a>
+    <nav class="nav" id="site-nav" aria-label="Main"><a href="index.html">Home</a><a href="aboutme.html">About</a><a href="photography-entuna.html">Photography</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a></nav>
+    <button class="icon-btn theme-toggle" type="button" aria-label="Toggle dark mode"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    <button class="icon-btn menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="hero__media"><img src="assets/img/expensetracker-header.webp" srcset="assets/img/expensetracker-header-600.webp 600w, assets/img/expensetracker-header.webp 1600w" sizes="100vw" width="1600" height="860" alt="Expense Tracker" fetchpriority="high" decoding="async"></div>
+  <div class="container hero__content">
+    <span class="eyebrow">Personal project · WPF / .NET</span>
+    <h1>Expense Tracker</h1>
+    <p class="lead">A WPF/.NET application I'm creating to meet my own needs, based on my experience handling bills and payments. It supports multi-currency conversion and a main currency that you wish to pay/use. I'm trying to build it from scratch using my own libraries and implementation.</p>
+    <div class="actions"><a class="btn btn--primary" href="https://github.com/AlsonEntuna/ExpenseTracker" target="_blank" rel="noopener">GitHub repository ↗</a><a class="btn btn--light" href="https://alsonentuna.github.io/ExpenseTracker-Wiki/" target="_blank" rel="noopener">Documentation ↗</a></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow">Screens</span><h2>A look inside</h2></div>
+    <div class="gallery" aria-label="Expense Tracker screenshots"><figure><button type="button" data-full="assets/img/home-view.webp" data-caption="Main dashboard" aria-label="Open image: Expense Tracker — Main dashboard"><img src="assets/img/home-view.webp" srcset="assets/img/home-view-600.webp 600w, assets/img/home-view.webp 1493w" sizes="(max-width: 600px) 100vw, 360px" width="1493" height="624" alt="Expense Tracker — Main dashboard" loading="lazy" decoding="async"></button><figcaption>Main dashboard</figcaption></figure>
+<figure><button type="button" data-full="assets/img/expense-view.webp" data-caption="Expense view" aria-label="Open image: Expense Tracker — Expense view"><img src="assets/img/expense-view.webp" srcset="assets/img/expense-view-600.webp 600w, assets/img/expense-view.webp 1600w" sizes="(max-width: 600px) 100vw, 360px" width="1600" height="765" alt="Expense Tracker — Expense view" loading="lazy" decoding="async"></button><figcaption>Expense view</figcaption></figure>
+<figure><button type="button" data-full="assets/img/expensetracker-report.webp" data-caption="Expense data report" aria-label="Open image: Expense Tracker — Expense data report"><img src="assets/img/expensetracker-report.webp" srcset="assets/img/expensetracker-report-600.webp 600w, assets/img/expensetracker-report.webp 1600w" sizes="(max-width: 600px) 100vw, 360px" width="1600" height="867" alt="Expense Tracker — Expense data report" loading="lazy" decoding="async"></button><figcaption>Expense data report</figcaption></figure>
+<figure><button type="button" data-full="assets/img/expensetracker-report-breakdownchart.webp" data-caption="Graph breakdown" aria-label="Open image: Expense Tracker — Graph breakdown"><img src="assets/img/expensetracker-report-breakdownchart.webp" srcset="assets/img/expensetracker-report-breakdownchart-600.webp 600w, assets/img/expensetracker-report-breakdownchart.webp 1600w" sizes="(max-width: 600px) 100vw, 360px" width="1600" height="870" alt="Expense Tracker — Graph breakdown" loading="lazy" decoding="async"></button><figcaption>Graph breakdown</figcaption></figure>
+<figure><button type="button" data-full="assets/img/piggybankwindow.webp" data-caption="Piggy bank feature" aria-label="Open image: Expense Tracker — Piggy bank feature"><img src="assets/img/piggybankwindow.webp" srcset="assets/img/piggybankwindow-600.webp 600w, assets/img/piggybankwindow.webp 1600w" sizes="(max-width: 600px) 100vw, 360px" width="1600" height="844" alt="Expense Tracker — Piggy bank feature" loading="lazy" decoding="async"></button><figcaption>Piggy bank feature</figcaption></figure></div>
+<dialog class="lightbox" aria-label="Image viewer">
+  <figure style="margin:0"><img alt=""><figcaption class="lightbox__caption"></figcaption></figure>
+  <button class="lightbox__btn lightbox__prev" type="button" aria-label="Previous image">&#8249;</button>
+  <button class="lightbox__btn lightbox__next" type="button" aria-label="Next image">&#8250;</button>
+  <button class="lightbox__btn lightbox__close" type="button" aria-label="Close">&times;</button>
+</dialog>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow">Features</span><h2>Built with</h2></div>
+    <div class="features"><article class="feature reveal"><span class="icon" style="--icon: url(/assets/img/c-sharp-2.webp)" aria-hidden="true"></span><h3>C#</h3><p>I decided to push through C# because I still want to enjoy all the tool it provides and so I could also learn more about the new version of it. It's a pretty easy language to learn if you come from C-based languages like C/C++ or Java.</p></article>
+<article class="feature reveal"><span class="icon" style="--icon: url(/assets/img/window-information.webp)" aria-hidden="true"></span><h3>WPF</h3><p>I fell in love with how WPF is easy to grasp and learn. If you are familiar with XML and HTML then it wouldn't be a problem for you to use. Although it's mostly for Windows, I'm fine with it because I usually use Windows as my daily driver for all my dev projects.</p></article>
+<article class="feature reveal"><span class="icon" style="--icon: url(/assets/img/message-information.webp)" aria-hidden="true"></span><h3>Open source</h3><p>The main goal why I decided to make the code available is to share my ideas and approach in building my own WPF Application and Libraries. Also, I want to share that WPF is a great tool to use especially when creating your own applications.</p></article>
+<article class="feature reveal"><span class="icon" style="--icon: url(/assets/img/euro-coin.webp)" aria-hidden="true"></span><h3>Currency conversion</h3><p>Implementing my first attempt on realtime currency conversion that let's you add in multiple expenses in different currencies and converts into your main currency.</p></article>
+<article class="feature reveal"><span class="icon" style="--icon: url(/assets/img/savings.webp)" aria-hidden="true"></span><h3>Piggy bank</h3><p>With the new Piggy Bank feature, you can start tracking your savings for something you want to purchase or save up for like an appliance, gadget, and other things. It supports different currencies if you are saving up for something different.</p></article></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="split">
+      <div class="split__media reveal"><img src="assets/img/expensetracker-libraries.webp" srcset="assets/img/expensetracker-libraries-600.webp 600w, assets/img/expensetracker-libraries.webp 1400w" sizes="(max-width: 820px) 100vw, 560px" width="1400" height="753" alt="ExpenseTracker.Wpf library code" loading="lazy" decoding="async"></div>
+      <div class="reveal">
+        <span class="eyebrow">Building my own libraries</span>
+        <h2><a href="https://github.com/AlsonEntuna/ExpenseTracker/tree/develop/WPFWrappers" target="_blank" rel="noopener">ExpenseTracker.Wpf</a></h2>
+        <p>Trying to implement my own libraries from the ground up and trying to make them as useful for my future projects.</p>
+        <p>This is a library that contains mostly the things you need in WPF development, like ViewModels, Styles, Resources, and Converters.</p>
+        <p>The goal of this library is to have as many resources and utilities to reuse within the application.</p>
+      </div>
+    </div>
+    <div class="split split--reverse">
+      <div class="split__media reveal"><div class="video"><iframe src="https://player.vimeo.com/video/747908029" title="Expense Tracker demo" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div></div>
+      <div class="reveal">
+        <h2>Expense Tracker demo</h2>
+        <p>A quick walkthrough of the app in action.</p>
+        <div class="actions"><a class="btn btn--ghost" href="https://vimeo.com/747908029" target="_blank" rel="noopener">Watch on Vimeo ↗</a></div>
+      </div>
+    </div>
+    <div class="split">
+      <div class="split__media reveal"><img src="assets/img/wiki-view.webp" srcset="assets/img/wiki-view-600.webp 600w, assets/img/wiki-view.webp 1600w" sizes="(max-width: 820px) 100vw, 560px" width="1600" height="870" alt="Expense Tracker documentation site" loading="lazy" decoding="async"></div>
+      <div class="reveal">
+        <h2>ExpenseTracker documentation</h2>
+        <p>Feel free to learn how to use the tool and also provide feedback on how to properly document the experience of the tool.</p>
+        <div class="actions"><a class="btn btn--primary" href="https://alsonentuna.github.io/ExpenseTracker-Wiki/" target="_blank" rel="noopener">Documentation ↗</a><a class="btn btn--ghost" href="https://github.com/AlsonEntuna/ExpenseTracker" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/img/alson-logo-grn.webp" width="32" height="32" alt="">Alson Entuna</a>
+        <p class="muted" style="margin-top:.75rem">Lead Technical Artist — Pipeline &amp; Tools (CRYENGINE). Based in Germany.</p>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="mailto:alson.entuna@outlook.com">Email</a></li>
+          <li><a href="https://wa.me/4917666108047" target="_blank" rel="noopener">WhatsApp</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Links</h2>
+        <ul>
+          <li><a href="https://github.com/AlsonEntuna" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/johnalsonentuna/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://alsonentuna.blogspot.com/" target="_blank" rel="noopener">Legacy site</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Site</h2>
+        <ul>
+          <li><a href="aboutme.html">About</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="photography-entuna.html">Photography</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="site-footer__bottom">© <span data-year>2026</span> Alson Entuna</p>
+  </div>
+</footer>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>
